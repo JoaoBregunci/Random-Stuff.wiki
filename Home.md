@@ -1,17 +1,23 @@
 Welcome to the Random-Stuff wiki!
 
-Important Plug-ins:
+### Important Plug-ins:
 
-+Firebug
-+Data Tamper
-+User Agent Switcher
+- [Firebug](https://addons.mozilla.org/en-US/firefox/addon/firebug/)
 
-Important Text Editors:
+- [Data Tamper](https://addons.mozilla.org/en-us/firefox/addon/tamper-data/)
 
-Binary: 
-1- GHex
-2- LFHex
-3- WXHexEditor
+- [User Agent Switcher](https://addons.mozilla.org/en-us/firefox/addon/user-agent-switcher/)
+
+### Important Text Editors:
+
+##### All-Purpose:
+- [Atom](https://atom.io/)
+- [Wingware Python IDE](https://wingware.com/)
+
+##### Binary: 
+- [GHex](https://wiki.gnome.org/Apps/Ghex)
+- [LFHex](http://stoopidsimple.com/lfhex)
+
 
 All Purpose: Atom
              Wing IDE (Python Specifically)
