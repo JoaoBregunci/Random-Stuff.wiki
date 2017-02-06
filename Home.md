@@ -8,9 +8,10 @@ User Agent Switcher
 
 Important Text Editors:
 
-Binary: GHex
-        LFHex
-        WXHexEditor
+Binary: 
+1- GHex
+2- LFHex
+3- WXHexEditor
 
 All Purpose: Atom
              Wing IDE (Python Specifically)
