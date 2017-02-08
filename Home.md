@@ -10,10 +10,13 @@ Welcome to the Random-Stuff wiki!
 
 ### Security:
 
-##### Online Substitution Cypher:
+##### Substitution Cypher:
 
 - [Quipquip] (http://quipqiup.com/)
 
+##### Audio:
+
+- [Sonic Analyzer] (http://sonicvisualiser.org/download.html)
 
 ### Important Text Editors:
 
