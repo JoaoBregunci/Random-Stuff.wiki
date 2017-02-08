@@ -8,6 +8,13 @@ Welcome to the Random-Stuff wiki!
 
 - [User Agent Switcher](https://addons.mozilla.org/en-us/firefox/addon/user-agent-switcher/)
 
+### Security:
+
+##### Online Substitution Cypher:
+
+- [Quipquip] (http://quipqiup.com/)
+
+
 ### Important Text Editors:
 
 ##### All-Purpose:
@@ -17,8 +24,3 @@ Welcome to the Random-Stuff wiki!
 ##### Binary: 
 - [GHex](https://wiki.gnome.org/Apps/Ghex)
 - [LFHex](http://stoopidsimple.com/lfhex)
-
-
-All Purpose: Atom
-             Wing IDE (Python Specifically)
-             C-Lion
