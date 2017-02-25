@@ -6,6 +6,10 @@ Welcome to the Random-Stuff wiki!
 
 >- [Dave Marshall Guide] (http://users.cs.cf.ac.uk/Dave.Marshall/C/CE.html)
 
+##### Python:
+
+>- [Guide Web Scraping] (https://elitedatascience.com/python-web-scraping-libraries)
+
 ### Important Plug-ins:
 
 >- [Firebug](https://addons.mozilla.org/en-US/firefox/addon/firebug/)
